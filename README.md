@@ -24,4 +24,4 @@ A fully functional Android chatbot application built with Java, featuring MVVM a
 - **UI Components:** RecyclerView, LinearLayout
 - **Design:** Material Design principles
 
-## Project Structure
+
